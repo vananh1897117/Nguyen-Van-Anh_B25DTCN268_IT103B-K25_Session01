@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+        let nameBook = prompt("Vui lòng nhập tên sách");
+        let STT = prompt("Nhap so thu tu cua sach");
+        let bookID = `${nameBook.trim().toUpperCase().slice(0, 3)}-${STT}`;
+        console.log(`
+            Ten sach goc: ${nameBook}
+            Ma sach sau chuan hoa: ${bookID}
+        `);
+    </script>
+  </body>
+</html>
